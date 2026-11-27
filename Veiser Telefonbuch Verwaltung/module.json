@@ -1,0 +1,14 @@
+{
+  "id": "{C792A53E-89A2-4C7F-8C90-51CFAE52C314}",
+  "name": "Veiser Telefonbuch Verwaltung",
+  "type": 3,
+  "vendor": "Veiser",
+  "aliases": [
+    "Veiser Telefonbuch Verwaltung"
+  ],
+  "parentRequirements": [],
+  "childRequirements": [],
+  "implemented": [],
+  "prefix": "VTB",
+  "url": ""
+}
